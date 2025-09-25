@@ -1,0 +1,14 @@
+writeToFile:
+  enabled: true # 是否写入到文件
+  filePath: newFile.yaml # 文件路径
+target: clash # subconverter将要输出的订阅类型
+url: 输入你的订阅地址
+subconverterUrl: 你的subconverter服务地址
+custom:
+  # 修补的文件类型： raw
+  # raw: 不做任何修改
+  # patch: 将tun模式的给补充上去
+  # patch and replace:  将tun模式的给补充上去，并将指定代理组的第一个节点替换成指定的节点
+  genType: patch and replace
+  selectNodeSubstr: 节点选择
+  replaceName: 美国-旧金山丨1x US
