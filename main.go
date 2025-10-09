@@ -2,21 +2,20 @@ package main
 
 import (
 	"errors"
-	"flag"
 	"fmt"
 	"os"
 	"reflect"
 	"strings"
 
 	"github.com/goccy/go-yaml"
+	flag "github.com/spf13/pflag"
 	"github.com/spf13/viper"
 	"resty.dev/v3"
 )
 
 func main() {
-
-	genConfig := flag.Bool("gen-config", false, "生成默认配置文件")
-	configName := flag.String("config-name", "config.yaml", "读取或生成的配置文件的名字")
+	genConfig := flag.BoolP("gen-config", "g", false, "生成默认配置文件")
+	configName := flag.StringP("config-name", "c", "config.yaml", "读取或生成的配置文件的名字")
 
 	flag.Parse()
 
